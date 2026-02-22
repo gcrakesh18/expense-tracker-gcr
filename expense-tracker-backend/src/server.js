@@ -44,6 +44,10 @@ app.get("/", (req, res) => {
     res.send("Expense Tracker API is running");
 });
 
+app.get("/health", (req,res) => {
+    res.status(200).json({message:"Ok"});
+})
+
 // Start server
 const PORT = process.env.PORT || 5000;
 
